@@ -1,0 +1,70 @@
+{
+  "problem_id": 15347,
+  "target": "reference",
+  "passed": true,
+  "timestamp": "2026-12-30T14:08:58.333Z",
+  "seed": 42,
+  "canvas_variance": 590.36,
+  "console_errors": [],
+  "page_errors": [],
+  "checks_passed": 14,
+  "checks_total": 14,
+  "checks": [
+    {
+      "check": "REQ-01: Zero console/page errors on boot (console=[], page=[])",
+      "passed": true
+    },
+    {
+      "check": "REQ-01: Canvas non-black variance > 100 (actual=590.4)",
+      "passed": true
+    },
+    {
+      "check": "REQ-01/REQ-18: Title mode with seed=42",
+      "passed": true
+    },
+    {
+      "check": "REQ-01: Enter transitions to Floor 1 playing",
+      "passed": true
+    },
+    {
+      "check": "REQ-05: FOV active on spawn",
+      "passed": true
+    },
+    {
+      "check": "REQ-06: Keyboard movement advances turns (turn=10)",
+      "passed": true
+    },
+    {
+      "check": "REQ-05: Exploration expands/maintains FOV memory",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: P key pauses game",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: Input blocked while paused",
+      "passed": true
+    },
+    {
+      "check": "REQ-07/REQ-10: Real combat kill + bomb hit achieved (kills=1, score=50)",
+      "passed": true
+    },
+    {
+      "check": "REQ-14: Real permadeath gameover reached (mode=gameover, hp=0)",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: R key cleanly resets floor, turn, score, kills, and HP",
+      "passed": true
+    },
+    {
+      "check": "REQ-17: M key toggles audio mute cleanly",
+      "passed": true
+    },
+    {
+      "check": "REQ-01: Zero console/page errors after full E2E",
+      "passed": true
+    }
+  ]
+}

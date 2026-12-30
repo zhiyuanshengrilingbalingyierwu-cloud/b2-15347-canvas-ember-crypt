@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "title": "Ember Crypt",
+  "grid": {
+    "width": 36,
+    "height": 26,
+    "tileSize": 20,
+    "maxFloors": 3,
+    "fovRadius": 6,
+    "minRoomsPerFloor": 6
+  },
+  "player": {
+    "baseMaxHp": 100,
+    "baseAtk": 12,
+    "baseDef": 3,
+    "initialPotions": 1,
+    "initialBombs": 1,
+    "maxPotions": 5,
+    "maxBombs": 3,
+    "potionHeal": 35,
+    "bombDamage": 18,
+    "bombRadius": 2,
+    "xpPerLevelMultiplier": 60,
+    "levelUp": {
+      "maxHpGain": 15,
+      "atkGain": 3,
+      "defGain": 1,
+      "healRatio": 0.5
+    }
+  },
+  "monsters": {
+    "goblin": {
+      "name": "哥布林斥候",
+      "hp": 22,
+      "atk": 9,
+      "def": 1,
+      "xp": 25,
+      "score": 50,
+      "sight": 6,
+      "color": "#6cc45e"
+    },
+    "skeleton": {
+      "name": "骸骨弓手",
+      "hp": 28,
+      "atk": 11,
+      "def": 2,
+      "xp": 35,
+      "score": 75,
+      "sight": 7,
+      "rangeMin": 2,
+      "rangeMax": 4,
+      "color": "#d8d4c5"
+    },
+    "golem": {
+      "name": "熔岩傀儡",
+      "hp": 52,
+      "atk": 16,
+      "def": 5,
+      "xp": 55,
+      "score": 120,
+      "sight": 5,
+      "color": "#d95b2b"
+    },
+    "warden": {
+      "name": "余烬守望者",
+      "hp": 110,
+      "atk": 18,
+      "def": 5,
+      "xp": 150,
+      "score": 500,
+      "sight": 9,
+      "novaPeriod": 4,
+      "novaDamage": 22,
+      "novaRadius": 2,
+      "color": "#ff3d5a",
+      "isBoss": true
+    }
+  },
+  "items": {
+    "potion": {
+      "name": "余烬药水",
+      "kind": "consumable",
+      "color": "#e5486b"
+    },
+    "bomb": {
+      "name": "余烬炸弹",
+      "kind": "consumable",
+      "color": "#f59e0b"
+    },
+    "weapon_iron": {
+      "name": "锈铁短剑",
+      "kind": "weapon",
+      "atkBonus": 3,
+      "color": "#9cb4c9"
+    },
+    "weapon_obsidian": {
+      "name": "黑曜战刃",
+      "kind": "weapon",
+      "atkBonus": 6,
+      "color": "#a78bfa"
+    },
+    "weapon_ember": {
+      "name": "余烬巨剑",
+      "kind": "weapon",
+      "atkBonus": 9,
+      "color": "#ff7847"
+    },
+    "shield_leather": {
+      "name": "加固皮盾",
+      "kind": "armor",
+      "defBonus": 2,
+      "color": "#c08552"
+    },
+    "shield_steel": {
+      "name": "精钢塔盾",
+      "kind": "armor",
+      "defBonus": 4,
+      "color": "#7dd3fc"
+    }
+  },
+  "floors": [
+    {
+      "floor": 1,
+      "name": "灰烬前厅",
+      "monsters": ["goblin", "goblin", "goblin", "skeleton", "skeleton"],
+      "items": ["potion", "potion", "bomb", "weapon_iron", "shield_leather"]
+    },
+    {
+      "floor": 2,
+      "name": "黑曜长廊",
+      "monsters": ["goblin", "goblin", "skeleton", "skeleton", "golem", "golem"],
+      "items": ["potion", "potion", "bomb", "weapon_obsidian", "shield_steel"]
+    },
+    {
+      "floor": 3,
+      "name": "余烬圣坛",
+      "monsters": ["goblin", "skeleton", "golem", "golem", "warden"],
+      "items": ["potion", "potion", "bomb", "weapon_ember"]
+    }
+  ]
+}

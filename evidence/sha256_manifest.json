@@ -1,0 +1,232 @@
+{
+  "problem_id": 15347,
+  "title": "Ember Crypt",
+  "engine": "Native HTML5 Canvas 2D",
+  "generated_at": "2026-12-30T14:09:03.114Z",
+  "required_elements_checked": 23,
+  "rubric_items_count": 28,
+  "secret_scan_hits": 0,
+  "file_count": 44,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 50,
+      "sha256": "6180399c93be9a40d805b413b0b7d3ad5badbdfe8ba3d051729ab38699b26fe2"
+    },
+    {
+      "path": "01_prompt/requirement.md",
+      "bytes": 6888,
+      "sha256": "0602674bd740f34d69aa905ea4268755afcf19ca5587e46e9d2705ee52cb9694"
+    },
+    {
+      "path": "02_starter/index.html",
+      "bytes": 656,
+      "sha256": "db70f46198a3c02998f4129d9b3865e6b5a3a54273789fe7e057f119186cbc64"
+    },
+    {
+      "path": "02_starter/package-lock.json",
+      "bytes": 35797,
+      "sha256": "3b9187a6eb5417e2dd3b67afd5c9bd405d674c2cc12921d637637d6574d659fe"
+    },
+    {
+      "path": "02_starter/package.json",
+      "bytes": 287,
+      "sha256": "2227ecacd28b2c09678c44e4e6a489ce40c8bb4701287758419531061c1e4289"
+    },
+    {
+      "path": "02_starter/src/data/gameConfig.json",
+      "bytes": 2962,
+      "sha256": "93a786d3abade126aa8b123fef4d98e02f8a005b4e733774b339a6c54bbdc7b3"
+    },
+    {
+      "path": "02_starter/src/main.ts",
+      "bytes": 1212,
+      "sha256": "4c1f4b8d8bc30f5bbe4bb1bb79e7ee36570064f980f0b8565ff7fd4ff7c31067"
+    },
+    {
+      "path": "02_starter/tsconfig.json",
+      "bytes": 416,
+      "sha256": "836420910175594d85e68d08011fc055774a44c4cc1aa8e84e48a88ce4c712e3"
+    },
+    {
+      "path": "02_starter/vite.config.ts",
+      "bytes": 176,
+      "sha256": "ab2b1888bbc0b5793ff25910364113cb776ec79e3515abc82776d78648cb9046"
+    },
+    {
+      "path": "03_reference_solution/BUILD_AND_RUN.md",
+      "bytes": 802,
+      "sha256": "18ef4fbfffb32759ee5b89c34a4b9f51eee0509dfe3981198eee6ae57011932f"
+    },
+    {
+      "path": "03_reference_solution/index.html",
+      "bytes": 2853,
+      "sha256": "a76571be1f88bf7384c3cb2fbd693b7e278ef7fb032164d28d0aa7af18b3c3af"
+    },
+    {
+      "path": "03_reference_solution/package-lock.json",
+      "bytes": 35801,
+      "sha256": "2ca0d4094ab15d223447029da43a180f460c166c1ebb3027a7b44310d31eaeb0"
+    },
+    {
+      "path": "03_reference_solution/package.json",
+      "bytes": 289,
+      "sha256": "cacf776b7b16329e7eabcf500fc989990edc9c555583250fea2df817a0430eef"
+    },
+    {
+      "path": "03_reference_solution/src/audio/SynthAudio.ts",
+      "bytes": 4426,
+      "sha256": "183fa4e6f9a9d91712c23c637789de3f38c7ae4ebee42ee2c608ffe535b39ba4"
+    },
+    {
+      "path": "03_reference_solution/src/data/gameConfig.json",
+      "bytes": 2962,
+      "sha256": "93a786d3abade126aa8b123fef4d98e02f8a005b4e733774b339a6c54bbdc7b3"
+    },
+    {
+      "path": "03_reference_solution/src/dungeon/BspGen.ts",
+      "bytes": 10464,
+      "sha256": "a4597b2def98d87e9468a9fecfce6b9ab8f9c4990c7cb73d428dbadea7f2706d"
+    },
+    {
+      "path": "03_reference_solution/src/main.ts",
+      "bytes": 3762,
+      "sha256": "02cf0e7164c1a70be886d9a8aaafca79a34ca0b0048f8f205b9fd68d9cf5567e"
+    },
+    {
+      "path": "03_reference_solution/src/render/DungeonRenderer.ts",
+      "bytes": 16102,
+      "sha256": "cc276ddfb9225fff6dc53dc6c1313f6ea99b5198256711d690abd281bdcb4dc8"
+    },
+    {
+      "path": "03_reference_solution/src/sim/fov.ts",
+      "bytes": 1969,
+      "sha256": "870ab52666eed78ffd33b7954595dcb9eaf30dc88f85b7dd407eb2790b0903b3"
+    },
+    {
+      "path": "03_reference_solution/src/sim/rng.ts",
+      "bytes": 1177,
+      "sha256": "0c82197b1f71c53d6ff95b503e4274327aa97c5124ffe5627aa0b4a12c328757"
+    },
+    {
+      "path": "03_reference_solution/src/sim/RoguelikeSim.ts",
+      "bytes": 19910,
+      "sha256": "a4deed27b72d1f449ed4d2270580c9063fa3e2eb19d1140e004d7dc982f52eff"
+    },
+    {
+      "path": "03_reference_solution/src/sim/types.ts",
+      "bytes": 2852,
+      "sha256": "daa5888700515de679e54dea3d76f3fb2ee38cf9b9562625a2886c10cf72f078"
+    },
+    {
+      "path": "03_reference_solution/tsconfig.json",
+      "bytes": 516,
+      "sha256": "af35d768d20ff6084a0013d72ba708163188c9faaa62c9cd8cbd7c4356a5e4a7"
+    },
+    {
+      "path": "03_reference_solution/vite.config.ts",
+      "bytes": 196,
+      "sha256": "370e9898da97343b5461fbf4d6706452d50f965e0497349855c4fefe9952138c"
+    },
+    {
+      "path": "04_verification/agent_playtest/PLAYTEST_GUIDE.md",
+      "bytes": 2133,
+      "sha256": "192a6e399a2f96ce6ddd458bd456f88d55063d1146fb2d3c4f62628ac8126d47"
+    },
+    {
+      "path": "04_verification/agent_playtest/rubric.json",
+      "bytes": 6014,
+      "sha256": "f1000452b4230e53ca2fc3d53bbbe9872a76321def84b1cc2bf8b024471b6ee9"
+    },
+    {
+      "path": "04_verification/executable_tests/package-lock.json",
+      "bytes": 53491,
+      "sha256": "e9caa7f97adb1e928b358dd6e1f34a337f43f1f8c9cfb2021a43b0783f645f93"
+    },
+    {
+      "path": "04_verification/executable_tests/package.json",
+      "bytes": 297,
+      "sha256": "a7883c5eff741a37e66011ec91b790389c6f51c8f83ee9acc7892e13ee57ea23"
+    },
+    {
+      "path": "04_verification/executable_tests/scripts/run_e2e.mjs",
+      "bytes": 11961,
+      "sha256": "2b9faed32a42fe92eb2431ca89e0dd41e86d493668aec56fab42f860f0350e9f"
+    },
+    {
+      "path": "04_verification/executable_tests/tests/unit.test.ts",
+      "bytes": 5563,
+      "sha256": "c4c4e397ca42330f7c369952b5a4e673487ff6affe51c628c2448ee0a89ec73e"
+    },
+    {
+      "path": "04_verification/executable_tests/vitest.config.ts",
+      "bytes": 156,
+      "sha256": "c45bcd010feebb4d7fc0e3d94311c01249294f04057cf93e5e150dfb2e4975cb"
+    },
+    {
+      "path": "04_verification/verify_manifest.mjs",
+      "bytes": 5063,
+      "sha256": "2bacdbe7be5c1080564d44ed79d34f50c87e02271675bf7eb09cb44b835f04a5"
+    },
+    {
+      "path": "05_bonus_records/ai_dev_trajectory.md",
+      "bytes": 1252,
+      "sha256": "dd80a4f86f83905d18eea524f285dd08be7bb70e34f460d15435b51f4eb1597f"
+    },
+    {
+      "path": "05_bonus_records/design_revisions.md",
+      "bytes": 1490,
+      "sha256": "16534f77460e8d69fc1b1bd7ba9d07b48e9c2c1fa5591340301a8f0867a48d74"
+    },
+    {
+      "path": "05_bonus_records/playtest_feedback.md",
+      "bytes": 1243,
+      "sha256": "c04e46ee52624832c91a205fefc47f9bf52b3b6671a2a5e687ed41bb0e5624f3"
+    },
+    {
+      "path": "evidence/01_title.png",
+      "bytes": 29277,
+      "sha256": "375b5bd9742ae304b66461f6e7d958f3639554cc0618da3a00b678d4b6880ba7"
+    },
+    {
+      "path": "evidence/02_fov_explore.png",
+      "bytes": 28847,
+      "sha256": "35ea443da3eaed825beccd9d65759dfe9c8a7d07bbd5bec6080a73ebf610c372"
+    },
+    {
+      "path": "evidence/03_combat_inventory.png",
+      "bytes": 30404,
+      "sha256": "798f877742fad27237c1dfa09f3435b4538b546a73610c75a6875ce29734624d"
+    },
+    {
+      "path": "evidence/04_gameover_restart.png",
+      "bytes": 29364,
+      "sha256": "cb7b1353238fcd84cefd613aff798ec1b85466a0e866ac2be640d5568472be5d"
+    },
+    {
+      "path": "evidence/build_and_test.log",
+      "bytes": 2656,
+      "sha256": "b4e941e578f185c44601841298eb3c037c8c2336f43d8173bc7b81019061b8b2"
+    },
+    {
+      "path": "evidence/verify_report.json",
+      "bytes": 1669,
+      "sha256": "f516697b1be04cf0f2bdf78204f305955cbc60f981c6d7e4ce06efd6305dc6e9"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1605,
+      "sha256": "c956a76b7e6f61929218c93d5e7246a3bfcc2c10e3eb5eda1c38a7cfc010a539"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 3193,
+      "sha256": "844a1b4510c4ce377a3d26dd76db0bdf38691fae97c82fac1d0239fce4044054"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2627,
+      "sha256": "b24c0ad79696fac88f55677260f08d1b385087f95a391ba9c3b453d722088b46"
+    }
+  ]
+}

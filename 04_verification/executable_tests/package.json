@@ -1,0 +1,15 @@
+{
+  "name": "ember-crypt-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "vitest run",
+    "test:e2e": "node scripts/run_e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}

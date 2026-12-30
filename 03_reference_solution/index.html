@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>余烬地牢 Ember Crypt</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 100%;
+        height: 100%;
+        background: #0c0a0d;
+        color: #f4ece1;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Microsoft YaHei", monospace;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      #app {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      .canvas-wrap {
+        position: relative;
+        border: 2px solid #3c2b28;
+        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75), 0 0 24px rgba(255, 114, 46, 0.14);
+        border-radius: 6px;
+        overflow: hidden;
+        background: #120e13;
+      }
+      canvas {
+        display: block;
+        width: 960px;
+        height: 640px;
+        image-rendering: pixelated;
+      }
+      .toolbar {
+        width: 960px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        font-size: 11px;
+        color: #b7a496;
+        padding: 0 2px;
+      }
+      .toolbar span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .toolbar .btns {
+        display: flex;
+        gap: 6px;
+        flex-shrink: 0;
+      }
+      button {
+        background: #23191d;
+        color: #f4ece1;
+        border: 1px solid #593c33;
+        border-radius: 4px;
+        padding: 4px 8px;
+        font-size: 11px;
+        font-family: inherit;
+        white-space: nowrap;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #352329;
+        border-color: #ea7b3c;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="canvas-wrap">
+        <canvas id="game-canvas" width="960" height="640"></canvas>
+      </div>
+      <div class="toolbar">
+        <span id="controls-hint">WASD/方向键 移动攻击 · Space 等待 · 1 药水 · 2 炸弹 · P 暂停 · R 重开</span>
+        <div class="btns">
+          <button id="btn-start" type="button">开始 (Enter)</button>
+          <button id="btn-potion" type="button">药水 (1)</button>
+          <button id="btn-bomb" type="button">炸弹 (2)</button>
+          <button id="btn-pause" type="button">暂停 (P)</button>
+          <button id="btn-restart" type="button">重开 (R)</button>
+          <button id="btn-mute" type="button">音效: 开 (M)</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
